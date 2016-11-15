@@ -1,12 +1,6 @@
 Welcome to the cycsat wiki!
 
 
-`
-cycsat/
+`cycsat/
    simulation.py
-   archetype.py
-   
-
-
-
-`
+   archetype.py`
